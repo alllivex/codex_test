@@ -1,0 +1,16 @@
+[project]
+name = "codex-python-tutorial"
+version = "0.1.0"
+description = "A futuristic reading page for learning Python full-stack development with Codex."
+requires-python = ">=3.12"
+readme = "README.md"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
